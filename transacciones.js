@@ -1,13 +1,14 @@
 //MENU DE TRANSACCIONES: RETIRAR, SOLCULTAR SALDO, CONSIGNAR, CONSULTAR MOVIMIETOS, SALIR
-function menuTransacciones(){
+function transactionMenu(){
     let option = prompt("Transaccion vas a realizar : \n1. Retirar \n2. Consultar saldo \n3. Consignar \n4. Consultar movimientos \n5. Salir");
     switch(option){
         case "1":
             alert("Opción: Retirar");
-            userRegister();
+            retirarDinero();
             break;
         case "2":
             alert("Opción: Consultar saldo");
+            consultarSaldo();
             break;
         case "3":
             alert("Opción: Consignar");
@@ -20,9 +21,9 @@ function menuTransacciones(){
             break;
         default:
             alert("Opción no válida, por favor seleccione una opción del 1 al 5. ITENTA DE NUEVO");
-            menuTransacciones();
+            transactionMenu();
     }
 }
 //LLAMADA A LA FUNCION 
 console.log("¡Bienvenido al menú de transacciones!");
-menuTransacciones();
+transactionMenu();
